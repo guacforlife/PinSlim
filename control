@@ -1,0 +1,9 @@
+Package: com.guacforlife.pinslim
+Name: PinSlim
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Shrinks the pinned-conversations grid in Messages so the pins take less room.
+Maintainer: guacforlife
+Author: guacforlife
+Section: Tweaks
+Depends: mobilesubstrate
